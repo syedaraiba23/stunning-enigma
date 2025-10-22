@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serene Journal | Your Digital Sanctuary</title>
+    <meta name="description"
+        content="A modern, aesthetic digital journal for 2025-2026. Capture daily, weekly, and monthly reflections with a calm, creative interface.">
+    <meta name="keywords"
+        content="digital journal, journaling, 2025 journal, mindfulness, reflection, daily journal, weekly planner, monthly goals, mental wellness, productivity, creative writing, personal growth, self-care, organization, digital planning">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#home" class="logo">
+                    <i class="fas fa-book-open"></i>
+                    <span data-lang-key="site-title">Serene Journal</span>
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="#home" data-lang-key="nav-home">Home</a></li>
+                    <li><a href="#daily" data-lang-key="nav-daily">Daily</a></li>
+                    <li><a href="#weekly" data-lang-key="nav-weekly">Weekly</a></li>
+                    <li><a href="#monthly" data-lang-key="nav-monthly">Monthly</a></li>
+                    <li><a href="#about" data-lang-key="nav-about">About</a></li>
+                </ul>
+
+                <div class="nav-right">
+                    <div class="language-toggle-container">
+                        <div class="language-toggle" id="languageToggle">
+                            <i class="fas fa-globe"></i>
+                            <span id="currentLanguage">EN</span>
+                        </div>
+                        <div class="language-options" id="languageOptions">
+                            <div class="language-option active" data-lang="en">
+                                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MCAzMCI+PHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMDEyMTY5Ii8+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYiIGZpbGw9IiNjODEwMmUiLz48cmVjdCB4PSIwIiB5PSI2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMCIgeT0iMTIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2IiBmaWxsPSIjYzgxMDJlIi8+PHJlY3QgeD0iMCIgeT0iMTgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSIwIiB5PSIyNCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYiIGZpbGw9IiNjODEwMmUiLz48L3N2Zz4="
+                                    class="flag-icon">
+                                English
+                            </div>
+                            <div class="language-option" data-lang="es">
+                                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MCAzMCI+PHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjYzYwYjM3Ii8+PHJlY3QgeD0iMjAiIHdpZHRoPSI0MCIgaGVpZ2h0PSIzMCIgZmlsbD0iI2NjMjEyOSIvPjwvc3ZnPg=="
+                                    class="flag-icon">
+                                Español
+                            </div>
+                            <div class="language-option" data-lang="fr">
+                                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MCAzMCI+PHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjZmYiLz48cmVjdCB4PSIwIiB3aWR0aD0iMjAiIGhlaWdodD0iMzAiIGZpbGw9IiMwMDU1YTAiLz48cmVjdCB4PSI0MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjZDUyNjM1Ii8+PC9zdmc+"
+                                    class="flag-icon">
+                                Français
+                            </div>
+                            <div class="language-option" data-lang="de">
+                                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MCAzMCI+PHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjZmYwMDAwIi8+PHJlY3QgeT0iMTAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHk9IjIwIiB3aWR0aD0iNjAiIGhlaWdodD0iMTAiIGZpbGw9IiNmZmNjMDAiLz48L3N2Zz4="
+                                    class="flag-icon">
+                                Deutsch
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hamburger" id="hamburger">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-lang-key="hero-title">Your Digital Sanctuary</h1>
+                <p data-lang-key="hero-description">A beautifully designed journal to capture your thoughts, goals, and
+                    reflections. Embrace mindfulness with our calm, creative interface that inspires daily writing.</p>
+                <div class="hero-buttons">
+                    <a href="#daily" class="btn" data-lang-key="cta-start">Start Journaling</a>
+                    <a href="#about" class="btn btn-secondary" data-lang-key="cta-learn">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-container">
+                    <img src="/images/hero.jpg"
+                        alt="Beautiful journal and writing tools" class="hero-img">
+                    <div class="hero-image-content"></div>
+                   
+                    <!-- <h3 data-lang-key="hero-image-title">Your Thoughts, Beautifully Organized</h3> -->
+                    <!-- <p data-lang-key="hero-image-subtitle">Modern journaling for a mindful life</p> -->
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Daily Journal Section -->
+    <section id="daily" class="journal-sections">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang-key="daily-title">Daily Journal</h2>
+                <p data-lang-key="daily-description">Capture your daily thoughts, reflections, and moments of gratitude.
+                    Start each day with intention and end with reflection.</p>
+            </div>
+
+            <div class="cards-container">
+                <div class="section-card">
+                    <img src="/images/morning.jpg"
+                        alt="Morning journaling routine" class="section-card-img">
+                    <h3 data-lang-key="daily-morning">Morning Pages</h3>
+                    <p data-lang-key="daily-morning-desc">Begin your day with clarity by writing three pages of
+                        stream-of-consciousness thoughts.</p>
+                    <a href="#" class="btn" data-lang-key="btn-start">Start Writing</a>
+                </div>
+
+                <div class="section-card">
+                    <img src="/images/evening.jpg"
+                        alt="Evening reflection" class="section-card-img">
+                    <h3 data-lang-key="daily-evening">Evening Reflection</h3>
+                    <p data-lang-key="daily-evening-desc">Review your day, acknowledge accomplishments, and set
+                        intentions for tomorrow.</p>
+                    <a href="#" class="btn" data-lang-key="btn-start">Start Writing</a>
+                </div>
+
+                <div class="section-card">
+                    <img src="/images/gratitude.jpg"
+                        alt="Gratitude journal" class="section-card-img">
+                    <h3 data-lang-key="daily-gratitude">Gratitude Log</h3>
+                    <p data-lang-key="daily-gratitude-desc">Record three things you're grateful for each day to
+                        cultivate positivity.</p>
+                    <a href="#" class="btn" data-lang-key="btn-start">Start Writing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="carousel-section" id="carousel">
+        <div class="container">
+            <div class="carousel-header">
+                <h2 data-lang-key="carousel-title">Recent Journal Entries</h2>
+                <p data-lang-key="carousel-subtitle">Explore your latest reflections and memories</p>
+            </div>
+
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide">
+                        <div class="journal-card">
+                            <img src="/images/reflection.jpg"
+                                alt="Morning reflections journal entry"
+                                style="width: 100%; height: 200px; object-fit: cover; margin-bottom: 1.5rem;">
+                            <div class="card-header">
+                                <span class="card-date" data-lang-key="entry1-date">April 15, 2025</span>
+                                <span class="card-category" data-lang-key="category-daily">Daily</span>
+                            </div>
+                            <h3 class="card-title" data-lang-key="entry1-title">Morning Reflections</h3>
+                            <p class="card-content" data-lang-key="entry1-content">Today I woke up feeling refreshed and
+                                ready to tackle new challenges. The sunrise was particularly beautiful this morning,
+                                painting the sky in hues of orange and pink...</p>
+                            <div class="card-footer">
+                                <div class="card-tags">
+                                    <span class="tag" data-lang-key="tag-reflection">Reflection</span>
+                                    <span class="tag" data-lang-key="tag-gratitude">Gratitude</span>
+                                </div>
+                                <a href="#" class="btn" data-lang-key="btn-read">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <div class="journal-card">
+                            <img src="/images/weekly.jpg"
+                                alt="Weekly goals review"
+                                style="width: 100%; height: 200px; object-fit: cover; margin-bottom: 1.5rem;">
+                            <div class="card-header">
+                                <span class="card-date" data-lang-key="entry2-date">April 12, 2025</span>
+                                <span class="card-category" data-lang-key="category-weekly">Weekly</span>
+                            </div>
+                            <h3 class="card-title" data-lang-key="entry2-title">Weekly Goals Review</h3>
+                            <p class="card-content" data-lang-key="entry2-content">This week has been productive
+                                overall. I managed to complete three out of five major tasks. The meditation practice is
+                                helping me stay focused and centered throughout the day...</p>
+                            <div class="card-footer">
+                                <div class="card-tags">
+                                    <span class="tag" data-lang-key="tag-productivity">Productivity</span>
+                                    <span class="tag" data-lang-key="tag-goals">Goals</span>
+                                </div>
+                                <a href="#" class="btn" data-lang-key="btn-read">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <div class="journal-card">
+                            <img src="/images/planning.jpg"
+                                alt="Monthly reflection and planning"
+                                style="width: 100%; height: 200px; object-fit: cover; margin-bottom: 1.5rem;">
+                            <div class="card-header">
+                                <span class="card-date" data-lang-key="entry3-date">April 8, 2025</span>
+                                <span class="card-category" data-lang-key="category-monthly">Monthly</span>
+                            </div>
+                            <h3 class="card-title" data-lang-key="entry3-title">March Reflections & April Intentions
+                            </h3>
+                            <p class="card-content" data-lang-key="entry3-content">As we move into April, I'm reflecting
+                                on the growth and challenges of March. This month, I want to focus more on creative
+                                projects and deepening my meditation practice...</p>
+                            <div class="card-footer">
+                                <div class="card-tags">
+                                    <span class="tag" data-lang-key="tag-reflection">Reflection</span>
+                                    <span class="tag" data-lang-key="tag-planning">Planning</span>
+                                </div>
+                                <a href="#" class="btn" data-lang-key="btn-read">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-nav">
+                <div class="carousel-dot active" data-index="0"></div>
+                <div class="carousel-dot" data-index="1"></div>
+                <div class="carousel-dot" data-index="2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Journal Section -->
+    <section id="weekly" class="journal-sections">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang-key="weekly-title">Weekly Planner</h2>
+                <p data-lang-key="weekly-description">Plan your week, set goals, and track progress. Reflect on weekly
+                    achievements and areas for growth.</p>
+            </div>
+
+            <div class="cards-container">
+                <div class="section-card">
+                    <img src="/images/goals.jpg"
+                        alt="Weekly goals planning" class="section-card-img">
+                    <h3 data-lang-key="weekly-goals">Weekly Goals</h3>
+                    <p data-lang-key="weekly-goals-desc">Set 3-5 main objectives for the week and break them down into
+                        actionable steps.</p>
+                    <a href="#" class="btn" data-lang-key="btn-explore">Set Goals</a>
+                </div>
+
+                <div class="section-card">
+                    <img src="/images/progress.jpg"
+                        alt="Progress tracking" class="section-card-img">
+                    <h3 data-lang-key="weekly-progress">Progress Tracking</h3>
+                    <p data-lang-key="weekly-progress-desc">Monitor your daily progress toward weekly objectives with
+                        visual trackers.</p>
+                    <a href="#" class="btn" data-lang-key="btn-explore">Track Progress</a>
+                </div>
+
+                <div class="section-card">
+                    <img src="/images/weeklyreview.jpg"
+                        alt="Weekly review" class="section-card-img">
+                    <h3 data-lang-key="weekly-review">Weekly Review</h3>
+                    <p data-lang-key="weekly-review-desc">Reflect on accomplishments, challenges, and lessons learned
+                        each week.</p>
+                    <a href="#" class="btn" data-lang-key="btn-explore">Start Review</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monthly Journal Section -->
+    <section id="monthly" class="journal-sections">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang-key="monthly-title">Monthly Overview</h2>
+                <p data-lang-key="monthly-description">Gain perspective with monthly reflections, habit tracking, and
+                    long-term goal setting for personal growth.</p>
+            </div>
+
+            <div class="cards-container">
+                <div class="section-card">
+                    <img src="/images/intentions.jpg"
+                        alt="Monthly intentions" class="section-card-img">
+                    <h3 data-lang-key="monthly-goals">Monthly Intentions</h3>
+                    <p data-lang-key="monthly-goals-desc">Set overarching themes and goals for the month to guide your
+                        daily actions.</p>
+                    <a href="#" class="btn" data-lang-key="btn-explore">Set Intentions</a>
+                </div>
+
+                <div class="section-card">
+                    <img src="/images/checklist.jpg"
+                        alt="Habit tracker" class="section-card-img">
+                    <h3 data-lang-key="monthly-habits">Habit Tracker</h3>
+                    <p data-lang-key="monthly-habits-desc">Build positive routines by tracking daily habits throughout
+                        the month.</p>
+                    <a href="#" class="btn" data-lang-key="btn-explore">Track Habits</a>
+                </div>
+
+                <div class="section-card">
+                    <img src="/images/monthly.jpg"
+                        alt="Monthly reflection" class="section-card-img">
+                    <h3 data-lang-key="monthly-reflection">Monthly Reflection</h3>
+                    <p data-lang-key="monthly-reflection-desc">Review the month's highlights, challenges, and personal
+                        growth moments.</p>
+                    <a href="#" class="btn" data-lang-key="btn-explore">Reflect Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang-key="about-title">About Serene Journal</h2>
+                <p data-lang-key="about-subtitle">Discover the story behind your digital sanctuary for mindful living
+                </p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-lang-key="about-mission">Our Mission</h3>
+                    <p data-lang-key="about-mission-desc">Serene Journal was born from a simple idea: journaling should
+                        be a peaceful, inspiring practice that fits seamlessly into modern life. We believe that
+                        capturing your thoughts, setting intentions, and reflecting on your journey shouldn't feel like
+                        a chore, but rather a cherished ritual.</p>
+
+                    <h3 data-lang-key="about-vision">Our Vision</h3>
+                    <p data-lang-key="about-vision-desc">We envision a world where everyone has a beautiful digital
+                        space to process their thoughts, celebrate their growth, and navigate life's challenges with
+                        clarity and purpose. Our platform combines the timeless practice of journaling with modern
+                        design principles to create an experience that feels both familiar and innovative.</p>
+
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-palette"></i>
+                            <h4 data-lang-key="feature-design">Beautiful Design</h4>
+                            <p data-lang-key="feature-design-desc">Calm, minimalist interface that inspires creativity
+                            </p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-globe"></i>
+                            <h4 data-lang-key="feature-multilingual">Multilingual</h4>
+                            <p data-lang-key="feature-multilingual-desc">Available in multiple languages for global
+                                accessibility</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h4 data-lang-key="feature-responsive">Fully Responsive</h4>
+                            <p data-lang-key="feature-responsive-desc">Perfect experience on any device, anywhere</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4 data-lang-key="feature-privacy">Privacy Focused</h4>
+                            <p data-lang-key="feature-privacy-desc">Your thoughts are yours alone - we respect your
+                                privacy</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image">
+                    <img src="/images/about.jpg"
+                        alt="Serene Journal team" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 data-lang-key="site-title">Serene Journal</h3>
+                    <p data-lang-key="footer-description">A modern digital journal for mindful living in 2025-2026.
+                        Capture your thoughts, set intentions, and reflect on your journey.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3 data-lang-key="footer-links">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-lang-key="nav-home">Home</a></li>
+                        <li><a href="#daily" data-lang-key="nav-daily">Daily Journal</a></li>
+                        <li><a href="#weekly" data-lang-key="nav-weekly">Weekly Planner</a></li>
+                        <li><a href="#monthly" data-lang-key="nav-monthly">Monthly Overview</a></li>
+                        <li><a href="#about" data-lang-key="nav-about">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 data-lang-key="footer-resources">Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-lang-key="resource-tips">Journaling Tips</a></li>
+                        <li><a href="#" data-lang-key="resource-mindfulness">Mindfulness Exercises</a></li>
+                        <li><a href="#" data-lang-key="resource-productivity">Productivity Guides</a></li>
+                        <li><a href="#" data-lang-key="resource-blog">Blog</a></li>
+                        <li><a href="#" data-lang-key="resource-support">Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 data-lang-key="footer-newsletter">Newsletter</h3>
+                    <p data-lang-key="newsletter-description">Subscribe to receive journaling prompts and mindfulness
+                        tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" data-lang-key="placeholder-email"
+                            style="width: 100%; padding: 0.8rem; margin-bottom: 1rem; border: 1px solid #ddd; border-radius: var(--border-radius);">
+                        <button type="submit" class="btn" style="width: 100%;"
+                            data-lang-key="btn-subscribe">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-lang-key="footer-copyright">&copy; 2025 Serene Journal. Created with ❤️ by Syeda Raiba Naimee
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

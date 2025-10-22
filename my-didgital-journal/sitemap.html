@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitemap - Serene Journal | Digital Journal for 2025-2026</title>
+    <meta name="description" content="Complete sitemap for Serene Journal - Your digital sanctuary for mindful journaling in 2025-2026">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #FAFAF8;
+            color: #1A1A1A;
+            line-height: 1.6;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem 0;
+            border-bottom: 1px solid #E7D8C9;
+        }
+        
+        h1 {
+            color: #A3C4BC;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .last-updated {
+            color: #666;
+            font-style: italic;
+        }
+        
+        .sitemap-section {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        h2 {
+            color: #A3C4BC;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #E7D8C9;
+        }
+        
+        .sitemap-list {
+            list-style: none;
+        }
+        
+        .sitemap-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .sitemap-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .sitemap-list a {
+            color: #1A1A1A;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+        
+        .sitemap-list a:hover {
+            color: #A3C4BC;
+        }
+        
+        .sitemap-list a::before {
+            content: "📄";
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .home-link {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 0.8rem 1.5rem;
+            background-color: #A3C4BC;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .home-link:hover {
+            background-color: #8ab0a6;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .sitemap-section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Serene Journal Sitemap</h1>
+            <p class="last-updated">Last updated: <span id="currentDate"></span></p>
+        </header>
+        
+        <div class="sitemap-section">
+            <h2>Main Pages</h2>
+            <ul class="sitemap-list">
+                <li><a href="index.html">Homepage</a></li>
+                <li><a href="index.html#daily">Daily Journal</a></li>
+                <li><a href="index.html#weekly">Weekly Planner</a></li>
+                <li><a href="index.html#monthly">Monthly Overview</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+        </div>
+        
+        <div class="sitemap-section">
+            <h2>Journal Sections</h2>
+            <ul class="sitemap-list">
+                <li><a href="index.html#daily">Daily Reflections</a></li>
+                <li><a href="index.html#weekly">Weekly Planning</a></li>
+                <li><a href="index.html#monthly">Monthly Goals</a></li>
+                <li><a href="index.html#carousel">Recent Entries</a></li>
+            </ul>
+        </div>
+        
+        <div class="sitemap-section">
+            <h2>Resources</h2>
+            <ul class="sitemap-list">
+                <li><a href="#">Journaling Tips</a></li>
+                <li><a href="#">Mindfulness Exercises</a></li>
+                <li><a href="#">Productivity Guides</a></li>
+                <li><a href="#">Blog Articles</a></li>
+                <li><a href="#">Support Center</a></li>
+            </ul>
+        </div>
+        
+        <div class="sitemap-section">
+            <h2>Website Files</h2>
+            <ul class="sitemap-list">
+                <li><a href="index.html">index.html (Main Website)</a></li>
+                <li><a href="sitemap.html">sitemap.html (This Page)</a></li>
+                <li><a href="sitemap.xml">sitemap.xml (XML Sitemap)</a></li>
+                <li><a href="robots.txt">robots.txt (Search Engine Rules)</a></li>
+            </ul>
+        </div>
+        
+        <a href="index.html" class="home-link">← Back to Homepage</a>
+    </div>
+
+    <script>
+        // Set current date
+        document.getElementById('currentDate').textContent = new Date().toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+        });
+    </script>
+</body>
+</html>

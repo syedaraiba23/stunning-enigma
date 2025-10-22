@@ -1,0 +1,66 @@
+# robots.txt for Serene Journal - Digital Journal Website
+# Last updated: April 15, 2025
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://yourserenejournal.com/sitemap.xml
+Sitemap: https://yourserenejournal.com/sitemap.html
+
+# Allow all main pages
+Allow: /index.html
+Allow: /sitemap.html
+Allow: /sitemap.xml
+
+# Allow CSS and JavaScript files
+Allow: /*.css$
+Allow: /*.js$
+
+# Allow image files
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.svg$
+Allow: /*.webp$
+
+# Allow font files
+Allow: /*.woff$
+Allow: /*.woff2$
+Allow: /*.ttf$
+Allow: /*.eot$
+
+# Disallow admin and private areas (for future implementation)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /backup/
+
+# Crawl delay (optional - adjust based on server capacity)
+# Crawl-delay: 1
+
+# Specific rules for major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 1
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 2
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 2
